@@ -1,0 +1,436 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blogs &amp; Editing Guides â€” FrameCraft Studio</title>
+  <meta name="description" content="Read FrameCraft Studio's practical video editing blogs on color grading, YouTube retention, Instagram Reels, sound design, proxy workflows, and storytelling." />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="FrameCraft Studio Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="16" rx="3" />
+            <polygon points="10 9 16 12 10 15 10 9" fill="currentColor" stroke="none" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">FrameCraft</span>
+          <span class="brand-tag">Video Editing Studio</span>
+        </span>
+      </a>
+
+      <nav class="nav-pill" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="blogs.html" aria-current="page">Blogs</a>
+                <a href="index.html#faq">FAQ</a>
+        <div class="affiliate-wrap">
+          <button type="button" class="affiliate-btn" aria-expanded="false" aria-describedby="affiliate-tip">Affiliate</button>
+          <div class="affiliate-tooltip" id="affiliate-tip" role="tooltip">
+            some links on this website is Affiliate links. we may earn a commission at no extra cost to you. Our content remains independent and research based
+          </div>
+        </div>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-label="Open navigation menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="blogs.html" aria-current="page">Blogs</a>
+        <a href="index.html#faq">FAQ</a>
+    <a href="contact.html">Contact</a>
+    <details class="mobile-affiliate-details">
+      <summary>Affiliate Disclosure <span>&#9662;</span></summary>
+      <p>some links on this website is Affiliate links. we may earn a commission at no extra cost to you. Our content remains independent and research based</p>
+    </details>
+  </nav>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Insights &amp; Playbooks</span>
+        <h1>Video editing blogs built from real timelines.</h1>
+        <p>Filter by topic below and click <strong>Read More</strong> on any article to reveal the full guide right on the page.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter blogs by category">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All Guides (6)</button>
+          <button type="button" class="filter-btn" data-filter="color" aria-pressed="false">Color Grading</button>
+          <button type="button" class="filter-btn" data-filter="youtube" aria-pressed="false">YouTube Growth</button>
+          <button type="button" class="filter-btn" data-filter="reels" aria-pressed="false">Short-Form</button>
+          <button type="button" class="filter-btn" data-filter="audio" aria-pressed="false">Sound Design</button>
+          <button type="button" class="filter-btn" data-filter="workflow" aria-pressed="false">Workflow</button>
+          <button type="button" class="filter-btn" data-filter="story" aria-pressed="false">Storytelling</button>
+        </div>
+
+        <div class="blog-grid">
+          <!-- Blog 1 -->
+          <article class="blog-card" data-category="color">
+            <div class="blog-media">
+              <img src="assets/images/blog-color-grading.jpg" alt="Hands adjusting a color grading trackball panel beside a calibrated cinema monitor" loading="lazy" width="1280" height="720" />
+              <span class="blog-tag">Color Grading</span>
+            </div>
+            <div class="blog-body">
+              <div class="blog-meta">
+                <span>Dec 14, 2026</span>
+                <span>&#8226;</span>
+                <span>5 min read</span>
+              </div>
+              <h3>5 DaVinci Resolve Steps for Clean Cinematic Skin Tones</h3>
+              <p class="blog-excerpt">Stop relying on heavy LUTs that turn faces orange. Learn our node-tree workflow for natural skin tones across mixed lighting.</p>
+
+              <div class="blog-collapse" id="blog-post-1" aria-hidden="true">
+                <div class="blog-collapse-inner">
+                  <div class="blog-full-content">
+                    <p>Consistent skin tones separate amateur grades from commercial-grade films. Whether your footage was shot under warm tungsten office bulbs or overcast Mumbai daylight, building a disciplined node order ensures every shot matches cleanly.</p>
+                    <h4>Step 1: Normalize Log Footage Properly</h4>
+                    <p>Start with a Color Space Transform (CST) node mapping your camera gamut (S-Log3, C-Log, or Apple Log) into DaVinci Wide Gamut before making any creative adjustments. This preserves smooth highlight roll-off.</p>
+                    <h4>Step 2: Balance White Point &amp; Exposure</h4>
+                    <p>Inspect the RGB Parade scope and align neutral whites and shadows before adding saturation. If skin looks overly yellow or magenta, gently adjust Temperature and Tint on your primary balance node.</p>
+                    <h4>Step 3: Lock Onto the Vectorscope Skin Line</h4>
+                    <ul>
+                      <li>Create a circular Power Window around a lit cheek or forehead area.</li>
+                      <li>Check that the signal cluster sits cleanly along the skin-tone indicator line.</li>
+                      <li>Use Hue vs. Hue slightly to steer green LED casts back toward natural warmth.</li>
+                    </ul>
+                    <div class="blog-tip">Pro Tip: Grade the hero shot first, save it as a still in your Gallery, and split-screen compare adjacent clips so color shifts never creep across a scene.</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="blog-actions">
+                <button type="button" class="read-more-btn" aria-expanded="false" aria-controls="blog-post-1">
+                  <span class="read-more-label">Read More</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Blog 2 -->
+          <article class="blog-card" data-category="youtube">
+            <div class="blog-media">
+              <img src="assets/images/blog-youtube-retention.jpg" alt="Multi-track YouTube video editing timeline showing B-roll layers and audio waveforms" loading="lazy" width="1280" height="720" />
+              <span class="blog-tag">YouTube Growth</span>
+            </div>
+            <div class="blog-body">
+              <div class="blog-meta">
+                <span>Dec 08, 2026</span>
+                <span>&#8226;</span>
+                <span>6 min read</span>
+              </div>
+              <h3>How to Edit the First 30 Seconds to Double Retention</h3>
+              <p class="blog-excerpt">Viewers decide within seconds whether to keep watching. Here is how tight J-cuts, visual proof, and clear hooks hold attention.</p>
+
+              <div class="blog-collapse" id="blog-post-2" aria-hidden="true">
+                <div class="blog-collapse-inner">
+                  <div class="blog-full-content">
+                    <p>When a YouTube audience retention chart drops steeply at 0:15, the problem is rarely the topicâ€”it is almost always a slow opening edit. Long intro animations and generic greetings delay the payoff viewers clicked for.</p>
+                    <h4>Deliver Instant Proof in Frame One</h4>
+                    <p>Show a compelling preview clip, bold metric, or finished transformation immediately so the viewer knows they clicked the right video. Only after curiosity is locked in should you introduce the roadmap.</p>
+                    <h4>Use Rhythm Without Exhaustion</h4>
+                    <ul>
+                      <li>Cut dead silence and filler breaths using tight L-cuts and J-cuts.</li>
+                      <li>Layer relevant screen recordings or B-roll every 4â€“7 seconds during the hook.</li>
+                      <li>Shift music energy right as the core story begins at roughly 0:25â€“0:35.</li>
+                    </ul>
+                    <div class="blog-tip">Pro Tip: Review your opening 30 seconds with the volume off. If the story still communicates momentum visually, your retention graph will thank you.</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="blog-actions">
+                <button type="button" class="read-more-btn" aria-expanded="false" aria-controls="blog-post-2">
+                  <span class="read-more-label">Read More</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Blog 3 -->
+          <article class="blog-card" data-category="reels">
+            <div class="blog-media">
+              <img src="assets/images/blog-reels-editing.jpg" alt="Content creator editing a vertical Instagram reel on laptop and smartphone" loading="lazy" width="1280" height="720" />
+              <span class="blog-tag">Short-Form</span>
+            </div>
+            <div class="blog-body">
+              <div class="blog-meta">
+                <span>Nov 29, 2026</span>
+                <span>&#8226;</span>
+                <span>4 min read</span>
+              </div>
+              <h3>Caption Design &amp; Pacing Secrets for Viral Instagram Reels</h3>
+              <p class="blog-excerpt">Readable typography, safe-zone framing, and subtle sound design make short-form reels feel crisp and effortless to watch.</p>
+
+              <div class="blog-collapse" id="blog-post-3" aria-hidden="true">
+                <div class="blog-collapse-inner">
+                  <div class="blog-full-content">
+                    <p>Short-form editing is about clarity under speed. Over-animated flashing captions distract from the speakerâ€™s message, whereas disciplined typography guides the eye effortlessly.</p>
+                    <h4>Design Inside the 9:16 Safe Zone</h4>
+                    <p>Avoid putting text behind the bottom caption drawer or right-hand like/share buttons. Keeping subtitles centered slightly below chest level ensures readability across both Instagram Reels and YouTube Shorts.</p>
+                    <ul>
+                      <li>Display 3â€“5 words per caption beat for comfortable reading speed.</li>
+                      <li>Use high contrast white text with a subtle soft drop shadow instead of thick neon outlines.</li>
+                      <li>Trim awkward pauses at the end so the clip loops naturally back to the opening hook.</li>
+                    </ul>
+                    <div class="blog-tip">Pro Tip: Export vertical videos at 1080Ã—1920 H.264 around 15â€“20 Mbps VBR 2-pass to preserve sharpness after social media compression.</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="blog-actions">
+                <button type="button" class="read-more-btn" aria-expanded="false" aria-controls="blog-post-3">
+                  <span class="read-more-label">Read More</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Blog 4 -->
+          <article class="blog-card" data-category="audio">
+            <div class="blog-media">
+              <img src="assets/images/blog-sound-design.jpg" alt="Minimalist film audio mixing console with studio headphones, microphone, and waveform display" loading="lazy" width="1280" height="720" />
+              <span class="blog-tag">Sound Design</span>
+            </div>
+            <div class="blog-body">
+              <div class="blog-meta">
+                <span>Nov 21, 2026</span>
+                <span>&#8226;</span>
+                <span>5 min read</span>
+              </div>
+              <h3>Why Clean Audio Makes Average Video Look Cinematic</h3>
+              <p class="blog-excerpt">Viewers forgive soft focus far faster than harsh echo or booming music. Here is our practical dialogue mixing checklist.</p>
+
+              <div class="blog-collapse" id="blog-post-4" aria-hidden="true">
+                <div class="blog-collapse-inner">
+                  <div class="blog-full-content">
+                    <p>Audio carries emotional weight silently. A crisp dialogue track backed by balanced room tone immediately makes even smartphone footage feel professionally produced.</p>
+                    <h4>Build a Clean Dialogue Chain</h4>
+                    <p>Start with a gentle high-pass filter around 80 Hz to remove AC rumble, tame muddy boxiness near 250â€“350 Hz, and apply light compression so whispered and excited lines sit evenly together.</p>
+                    <ul>
+                      <li>Target speech peaks around -6 dB to -12 dB.</li>
+                      <li>Duck background music 14â€“18 dB beneath active dialogue.</li>
+                      <li>Add subtle ambient bed tones between cuts so edits never sound abruptly silent.</li>
+                    </ul>
+                    <div class="blog-tip">Pro Tip: Always test your final mix on both studio headphones and ordinary phone speakers before delivering the master export.</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="blog-actions">
+                <button type="button" class="read-more-btn" aria-expanded="false" aria-controls="blog-post-4">
+                  <span class="read-more-label">Read More</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Blog 5 -->
+          <article class="blog-card" data-category="workflow">
+            <div class="blog-media">
+              <img src="assets/images/blog-workflow.jpg" alt="Tidy video editor desk with laptop showing project bins and two portable NVMe SSD drives" loading="lazy" width="1280" height="720" />
+              <span class="blog-tag">Workflow</span>
+            </div>
+            <div class="blog-body">
+              <div class="blog-meta">
+                <span>Nov 12, 2026</span>
+                <span>&#8226;</span>
+                <span>6 min read</span>
+              </div>
+              <h3>The Folder &amp; Proxy Workflow That Saves 4 Hours Per Edit</h3>
+              <p class="blog-excerpt">Smooth playback and tidy bins mean zero missing media errors and faster revisionsâ€”even on 4K 10-bit camera files.</p>
+
+              <div class="blog-collapse" id="blog-post-5" aria-hidden="true">
+                <div class="blog-collapse-inner">
+                  <div class="blog-full-content">
+                    <p>Before importing a single clip into Premiere Pro or Resolve, structure beats speed. Searching through a messy Downloads folder kills creative momentum and invites broken file links when switching editors.</p>
+                    <h4>Our Standard Numbered Project Folder</h4>
+                    <ul>
+                      <li><code>01_FOOTAGE</code> â€” separated by Camera A, Camera B, and B-Roll.</li>
+                      <li><code>02_AUDIO</code> â€” lav mics, boom tracks, licensed music, and SFX.</li>
+                      <li><code>03_GRAPHICS</code> â€” logos, lower-thirds, and fonts.</li>
+                      <li><code>04_PROJECTS</code> â€” autosaves and versioned project files.</li>
+                      <li><code>05_EXPORTS</code> â€” drafts (v1, v2) and final approved masters.</li>
+                    </ul>
+                    <h4>Use ProRes Proxy for Butter-Smooth Scrubbing</h4>
+                    <p>Transcoding 4K H.265 clips into lightweight 1080p ProRes Proxy files lets even mid-range laptops scrub timelines effortlessly without dropped frames. Relink effortlessly right before your final export.</p>
+                    <div class="blog-tip">Pro Tip: Back up active projects to both a fast NVMe SSD and a cloud mirror so a single cable accident never delays a client deadline.</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="blog-actions">
+                <button type="button" class="read-more-btn" aria-expanded="false" aria-controls="blog-post-5">
+                  <span class="read-more-label">Read More</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Blog 6 -->
+          <article class="blog-card" data-category="story">
+            <div class="blog-media">
+              <img src="assets/images/blog-storytelling-cuts.jpg" alt="Two Indian filmmakers reviewing cinematic storyboard frames on a monitor in a sunlit studio" loading="lazy" width="1280" height="720" />
+              <span class="blog-tag">Storytelling</span>
+            </div>
+            <div class="blog-body">
+              <div class="blog-meta">
+                <span>Nov 03, 2026</span>
+                <span>&#8226;</span>
+                <span>7 min read</span>
+              </div>
+              <h3>Structuring Brand Films That Feel Human, Not Like Ads</h3>
+              <p class="blog-excerpt">People skip loud sales pitches instantly. Learn the 3-act framework we use to edit authentic founder stories and documentary reels.</p>
+
+              <div class="blog-collapse" id="blog-post-6" aria-hidden="true">
+                <div class="blog-collapse-inner">
+                  <div class="blog-full-content">
+                    <p>Modern audiences instinctively tune out overly polished corporate buzzwords. The brand films that earn shares and conversions focus on honest tension, relatable moments, and clear transformation.</p>
+                    <h4>Follow the Classic Three-Beat Arc</h4>
+                    <ol style="margin:0 0 0.9rem;padding-left:1.25rem;">
+                      <li><strong>The Friction:</strong> Open with a real obstacle or moment the customer immediately recognizes.</li>
+                      <li><strong>The Craft:</strong> Show behind-the-scenes detailsâ€”hands working, focused glances, authentic conversationsâ€”instead of repeating generic taglines.</li>
+                      <li><strong>The Outcome:</strong> End with calm proof and a clear next step rather than frantic flashing call-to-action banners.</li>
+                    </ol>
+                    <p>Give important dialogue lines a half-second of breathing room so viewers actually absorb the emotional punch before cutting to the next scene.</p>
+                    <div class="blog-tip">Pro Tip: Edit your radio cut (audio-only narrative) first. If the story flows brilliantly with a black screen, layering visuals will feel effortless.</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="blog-actions">
+                <button type="button" class="read-more-btn" aria-expanded="false" aria-controls="blog-post-6">
+                  <span class="read-more-label">Read More</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Us Info Strip (Shown on every page) -->
+    <section class="contact-strip-section" aria-label="Contact Us Information">
+      <div class="container">
+        <div class="contact-strip">
+          <div class="contact-strip-head">
+            <div>
+              <span class="contact-strip-badge">Contact Us &#8226; Direct Studio Desk</span>
+              <h2>Want us to edit your next video?</h2>
+            </div>
+            <a href="contact.html" class="btn btn-white btn-sm">Start a Project &#8594;</a>
+          </div>
+          <div class="contact-strip-grid">
+            <div class="contact-pill">
+              <div class="contact-pill-label">Name</div>
+              <div class="contact-pill-value">Aarav Sharma</div>
+            </div>
+            <div class="contact-pill">
+              <div class="contact-pill-label">Phone (India)</div>
+              <div class="contact-pill-value"><a href="tel:+919820145678">+91 98201 45678</a></div>
+            </div>
+            <div class="contact-pill">
+              <div class="contact-pill-label">Gmail</div>
+              <div class="contact-pill-value"><a href="mailto:aarav.framecraft@gmail.com">aarav.framecraft@gmail.com</a></div>
+            </div>
+            <div class="contact-pill">
+              <div class="contact-pill-label">Address</div>
+              <div class="contact-pill-value">402, Crystal Business Park, Andheri West, Mumbai 400053, India</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="16" rx="3" />
+                <polygon points="10 9 16 12 10 15 10 9" fill="currentColor" stroke="none" />
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">FrameCraft</span>
+              <span class="brand-tag">Video Editing Studio</span>
+            </span>
+          </a>
+          <p>High-retention video editing, color grading, and sound design for creators, startups, and modern brands across India and worldwide.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Pages</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blogs.html">Blogs</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Legal &amp; Trust</h3>
+          <ul class="footer-links">
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+            <li><button type="button" data-open-cookies>Cookie Settings</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contact Us</h3>
+          <ul class="footer-contact-list">
+            <li><span>Aarav Sharma (Founder &amp; Lead Editor)</span></li>
+            <li><a href="tel:+919820145678">+91 98201 45678</a></li>
+            <li><a href="mailto:aarav.framecraft@gmail.com">aarav.framecraft@gmail.com</a></li>
+            <li><span>402, Crystal Business Park, Andheri West, Mumbai, Maharashtra 400053, India</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&#169; <span data-current-year>2026</span> FrameCraft Studio. All rights reserved.</p>
+        <div class="footer-legal-bar">
+          <a href="privacy-policy.html" class="footer-action-btn">Privacy Policy</a>
+          <a href="terms.html" class="footer-action-btn">Terms &amp; Conditions</a>
+          <button type="button" class="footer-action-btn" data-open-cookies>Cookies</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

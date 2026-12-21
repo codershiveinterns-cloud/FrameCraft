@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="coffeeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2a1b14" />
+      <stop offset="55%" stop-color="#5a3b29" />
+      <stop offset="100%" stop-color="#8b6246" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#coffeeGrad)" />
+  <rect x="13" y="16" width="38" height="32" rx="7" fill="none" stroke="#f7efe5" stroke-width="4" />
+  <polygon points="27,24 41,32 27,40" fill="#f7efe5" />
+</svg>
